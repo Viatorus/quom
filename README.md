@@ -20,7 +20,7 @@ At the end there will be one single file with all your header and sources joined
 pip install --user quom
 ```
 
-Requires Python 3.9 or later.
+Requires Python 3.11 or later.
 
 ## How to use it
 
